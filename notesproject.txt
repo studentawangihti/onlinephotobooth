@@ -1,0 +1,9 @@
+notes / yang perlu diperhatikan :
+1. template ada menu popup kamera atau up dari galeri seperti yang dirancang sebelumnya, konsepnya pilih template -> popup pilih sumber foto ; galeri / kamera
+2. fitur "fitur" hanya ada di localhost
+3. halaman editor versi hosting tidak serapi localhost
+
+
+
+prompt terakhir :
+17:49 - wait untuk tes ini aku pakai desktop mode, nah untuk versi localhost kenapa beda sama yang di hosting? apa bisa dibuat versi hosting sama persis localhost?

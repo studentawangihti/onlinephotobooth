@@ -1,8 +1,11 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
   reactCompiler: true,
+  allowedDevOrigins: [
+    'photobooth.awgverse.site',
+    '*.awgverse.site',
+  ],
 };
 
 export default nextConfig;
